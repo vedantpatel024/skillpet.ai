@@ -1,0 +1,88 @@
+import { PetCompanion, PetId } from "@/types/skillpet";
+
+export const PETS: PetCompanion[] = [
+  {
+    id: "pip",
+    name: "Pip",
+    species: "Cozy Penguin",
+    baseForm: "Pip Chick",
+    evolvedForm: "Captain Pip",
+    tagline: "Curious explorer with a warm yellow beanie who loves clean logic.",
+    accentColor: "#f59e0b",
+    bgTint: "#fef3c7",
+  },
+  {
+    id: "kumo",
+    name: "Kumo",
+    species: "Cloud Bear",
+    baseForm: "Kumo Cub",
+    evolvedForm: "Guardian Kumo",
+    tagline: "Calm and steady study partner who keeps your daily streak alive.",
+    accentColor: "#64748b",
+    bgTint: "#f1f5f9",
+  },
+  {
+    id: "rexi",
+    name: "Rexi",
+    species: "Sprout Dino",
+    baseForm: "Rexi Hatchling",
+    evolvedForm: "Apex Rexi",
+    tagline: "Energetic green dino who cheers loudest when you ace a chapter!",
+    accentColor: "#22c55e",
+    bgTint: "#dcfce7",
+  },
+  {
+    id: "uni",
+    name: "Uni",
+    species: "Starlight Unicorn",
+    baseForm: "Uni Foal",
+    evolvedForm: "Celestial Uni",
+    tagline: "Creative problem-solver with a knack for design and AI prompts.",
+    accentColor: "#ec4899",
+    bgTint: "#fce7f3",
+  },
+  {
+    id: "hedge",
+    name: "Hedge",
+    species: "Sunny Lion",
+    baseForm: "Hedge Cub",
+    evolvedForm: "Royal Hedge",
+    tagline: "Brave mentor who helps you tackle tough algorithms step by step.",
+    accentColor: "#d97706",
+    bgTint: "#fef3c7",
+  },
+  {
+    id: "byte",
+    name: "Byte",
+    species: "Robo Pup",
+    baseForm: "Byte Pup",
+    evolvedForm: "Cyber Byte",
+    tagline: "Learning basic data types and simple operations. Feed him correct answers to level up!",
+    accentColor: "#10b981",
+    bgTint: "#d1fae5",
+  },
+  {
+    id: "milo",
+    name: "Milo",
+    species: "Clever Monkey",
+    baseForm: "Milo Scout",
+    evolvedForm: "Master Milo",
+    tagline: "Playful tinkerer who loves rapid iteration and experiments.",
+    accentColor: "#b45309",
+    bgTint: "#ffedd5",
+  },
+  {
+    id: "nimbus",
+    name: "Nimbus",
+    species: "Sky Cloud",
+    baseForm: "Nimbus Puff",
+    evolvedForm: "Storm Nimbus",
+    tagline: "Dreamy cloud buddy with a lucky star for late-night study sessions.",
+    accentColor: "#0ea5e9",
+    bgTint: "#e0f2fe",
+  },
+];
+
+export function getPetById(id: PetId): PetCompanion {
+  return PETS.find((p) => p.id === id) ?? PETS[2]; // default Rexi
+}
